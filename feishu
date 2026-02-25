@@ -1,0 +1,6 @@
+#!/bin/bash
+# 飞书机器人快捷命令
+# 安装: 将此文件链接到 /usr/local/bin/feishu
+PYTHON="/Library/Developer/CommandLineTools/usr/bin/python3"
+SCRIPT="/Users/kekelele/Documents/claude/skill/feishu_bot_skill/feishu.py"
+$PYTHON "$SCRIPT" "$@"

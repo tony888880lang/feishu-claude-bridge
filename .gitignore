@@ -1,0 +1,32 @@
+# 忽略配置文件（包含敏感信息）
+config.py
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# 运行时生成的文件
+*.log
+*.pid
+chat_id.txt
+input_queue.txt
+feishu_input.txt
+claude_output.txt
+
+# 环境
+.env
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
